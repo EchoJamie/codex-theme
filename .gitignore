@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Local environment
+.env
+.env.*
+
+# Build and package output
+dist/
+*.tmp
+*.temp
+
+# Editor and tool caches
+.idea/
+.vscode/
+.cache/
+

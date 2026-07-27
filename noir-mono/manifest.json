@@ -1,0 +1,52 @@
+{
+  "packageVersion": 1,
+  "themeId": "noir-mono",
+  "version": "1.0.1",
+  "skinApiVersion": 1,
+  "minClientVersion": "1.5.6",
+  "platforms": [
+    "macos",
+    "windows"
+  ],
+  "capabilities": [
+    "background",
+    "tokens",
+    "safe-css"
+  ],
+  "publisher": {
+    "id": "jamie",
+    "displayName": "Jamie"
+  },
+  "license": "Personal Use",
+  "provenance": {
+    "aiGenerated": false,
+    "summary": "Derived from Wallhaven wallpaper 6lppkq, tagged WLOP with source link to WLOP Patreon post violet-161730754. Processed locally for DreamSkin by cropping to 2560x1440 and applying tonal adjustment."
+  },
+  "files": [
+    {
+      "path": "theme.json",
+      "mediaType": "application/json",
+      "bytes": 760,
+      "sha256": "46dabfc5ba3adf26c3307f0454850f663ef53dee4a4c887047eedd4c1a18c4c4"
+    },
+    {
+      "path": "background.jpg",
+      "mediaType": "image/jpeg",
+      "bytes": 268542,
+      "sha256": "e6f323a3b1dfce4be9660537be2e1a6a70e4257dbd8bdc86b2ae222ba544ca56"
+    },
+    {
+      "path": "theme.css",
+      "mediaType": "text/css",
+      "bytes": 709,
+      "sha256": "176508c655f5645e74f40b2e60bff12b47e4de1bbe3a4ac31ff2348bc58b9e50"
+    },
+    {
+      "path": "LICENSE.txt",
+      "mediaType": "text/plain",
+      "bytes": 592,
+      "sha256": "e24dccc6d68d58c9a38639aaf381504ee87af5baee6db3c012f540b68fcf797c"
+    }
+  ],
+  "createdAt": "2026-07-27T13:12:00Z"
+}

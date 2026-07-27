@@ -1,0 +1,10 @@
+Personal use only.
+
+The included artwork is derived from Wallhaven wallpaper 6lppkq:
+https://wallhaven.cc/w/6lppkq
+https://w.wallhaven.cc/full/6l/wallhaven-6lppkq.jpg
+
+Wallhaven identifies the image with the WLOP tag and links the source to:
+https://www.patreon.com/wlop/posts/violet-161730754
+
+The background image in this package was locally processed for DreamSkin use by cropping, resizing, and applying tonal adjustments. The processing does not grant redistribution rights. Do not publish or redistribute this package unless you have separate permission from the artwork rights holder.

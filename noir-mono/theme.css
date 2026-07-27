@@ -1,0 +1,32 @@
+[data-ds-part="root"] {
+  font-family: -apple-system, blinkmacsystemfont, sans-serif;
+}
+
+[data-ds-part="sidebar"] {
+  background-color: rgba(14, 14, 14, 0.56);
+  border-color: rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(14px);
+}
+
+[data-ds-part="main"] {
+  background-color: rgba(0, 0, 0, 0.24);
+}
+
+[data-ds-part="home-hero"] {
+  color: var(--ds-theme-color-text);
+}
+
+[data-ds-part="composer"] {
+  background-color: rgba(18, 18, 18, 0.62);
+  border-color: rgba(255, 255, 255, 0.18);
+  border-radius: 18px;
+  backdrop-filter: blur(16px);
+}
+
+[data-ds-part="composer"]:focus-visible {
+  border-color: var(--ds-theme-color-accent);
+}
+
+[data-ds-part="message"] {
+  border-color: rgba(255, 255, 255, 0.12);
+}
