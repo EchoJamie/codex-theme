@@ -14,8 +14,8 @@
     "safe-css"
   ],
   "publisher": {
-    "id": "jamie",
-    "displayName": "Jamie"
+    "id": "EchoJamie",
+    "displayName": "EchoJamie"
   },
   "license": "Personal Use",
   "provenance": {
@@ -26,8 +26,8 @@
     {
       "path": "theme.json",
       "mediaType": "application/json",
-      "bytes": 760,
-      "sha256": "46dabfc5ba3adf26c3307f0454850f663ef53dee4a4c887047eedd4c1a18c4c4"
+      "bytes": 606,
+      "sha256": "bffc78bb2a7256ede136ac8a77e28dc539036b31b3ceeaf04bf18860b8684676"
     },
     {
       "path": "background.jpg",
