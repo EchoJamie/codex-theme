@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "noir-violet",
+  "name": "Noir Violet",
+  "brandSubtitle": "CODEX DREAM SKIN",
+  "tagline": "在深色里保持专注。",
+  "projectPrefix": "选择项目 · ",
+  "projectLabel": "◉  选择项目",
+  "statusText": "DREAM SKIN ONLINE",
+  "quote": "MAKE SOMETHING WONDERFUL",
+  "image": "background.jpg",
+  "appearance": "dark",
+  "art": {
+    "focusX": 0.5,
+    "focusY": 0.5,
+    "safeArea": "center",
+    "taskMode": "ambient"
+  },
+  "artMetadata": {
+    "wide": true,
+    "aspect": "wide",
+    "safeArea": "center",
+    "focusX": 0.5,
+    "focusY": 0.5,
+    "taskMode": "ambient"
+  },
+  "colors": {
+    "background": "#071116",
+    "panel": "#0b1a20",
+    "panelAlt": "#10272c",
+    "accent": "#9a78b4",
+    "accentAlt": "#9a78b4",
+    "secondary": "#9fb5c0",
+    "highlight": "#b76f68",
+    "text": "#f2fff7",
+    "muted": "#a7c2ba",
+    "line": "rgba(154, 120, 180, 0.32)"
+  }
+}
