@@ -38,8 +38,8 @@
     {
       "path": "theme.css",
       "mediaType": "text/css",
-      "bytes": 709,
-      "sha256": "176508c655f5645e74f40b2e60bff12b47e4de1bbe3a4ac31ff2348bc58b9e50"
+      "bytes": 636,
+      "sha256": "90576be26df7949666825b6a50beba4179dc860513f962ca7049653542267477"
     },
     {
       "path": "LICENSE.txt",
