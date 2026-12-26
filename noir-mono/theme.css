@@ -3,7 +3,7 @@
 }
 
 [data-ds-part="sidebar"] {
-  background-color: rgba(14, 14, 14, 0.56);
+  background-color: rgba(17, 17, 17, 0.40);
   border-color: rgba(255, 255, 255, 0.16);
   backdrop-filter: blur(14px);
 }
@@ -17,7 +17,7 @@
 }
 
 [data-ds-part="composer"] {
-  background-color: rgba(18, 18, 18, 0.62);
+  background-color: rgba(17, 17, 17, 0.75);
   border-color: rgba(255, 255, 255, 0.18);
   border-radius: 18px;
   backdrop-filter: blur(16px);
@@ -25,8 +25,4 @@
 
 [data-ds-part="composer"]:focus-visible {
   border-color: var(--ds-theme-color-accent);
-}
-
-[data-ds-part="message"] {
-  border-color: rgba(255, 255, 255, 0.12);
 }
